@@ -1292,6 +1292,13 @@ textarea.contact-form__input { resize: vertical; min-height: 120px; }
   transition: color 0.2s;
 }
 .site-footer__links a:hover { color: var(--cyan); }
+.site-footer__cta {
+  color: var(--green);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.site-footer__cta:hover,
+.site-footer__cta:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1020px) {

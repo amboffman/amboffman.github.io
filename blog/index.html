@@ -7,11 +7,11 @@ title: Blog
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blog — Anthony Boffman</title>
-    <meta name="description" content="Dev log from Anthony Boffman — notes on enterprise fullstack engineering, AI-assisted development, and shipping real systems.">
+    <meta name="description" content="Anthony Boffman's dev log. Notes on building big web apps, working alongside AI, and what actually makes it to production.">
     <link rel="canonical" href="{{ '/blog/' | absolute_url }}">
     <meta name="theme-color" content="#0a0f14">
     <meta property="og:title" content="Blog — Anthony Boffman">
-    <meta property="og:description" content="Dev log — notes on enterprise fullstack engineering, AI-assisted development, and shipping real systems.">
+    <meta property="og:description" content="Notes on building big web apps, working alongside AI, and what actually makes it to production.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="{{ '/blog/' | absolute_url }}">
     <meta property="og:image" content="{{ '/assets/og-image.png' | absolute_url }}">
@@ -35,10 +35,10 @@ title: Blog
                 <h1 class="section__title"><span class="slashes">//</span>Dev Log</h1>
                 <p class="section__meta"><span class="ok">●</span> {{ site.posts.size }}_POST{% unless site.posts.size == 1 %}S{% endunless %} · <a class="feed-link" href="/feed.xml">RSS</a></p>
             </div>
-            <p class="section__intro">Notes from the field — enterprise fullstack engineering, AI-assisted development, and what actually ships.</p>
+            <p class="section__intro">Notes on building big web apps, working alongside AI, and what actually makes it to production.</p>
 
             {% if site.posts.size == 0 %}
-            <p class="post-list__empty mono-label">// no entries yet — first post compiling…</p>
+            <p class="post-list__empty mono-label">// no posts yet. first one's compiling…</p>
             {% endif %}
 
             <div class="post-list">
