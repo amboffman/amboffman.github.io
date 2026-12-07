@@ -265,8 +265,8 @@
                             </ul>
                             <p class="proj-card__tags">TypeScript<span class="sep">·</span>Next.js 16<span class="sep">·</span>Anthropic SDK<span class="sep">·</span>MCP<span class="sep">·</span>Postgres / Drizzle<span class="sep">·</span>OpenTelemetry</p>
                             <div class="proj-card__links">
-                                <a class="mono-link" href="https://venue-insights-platform.vercel.app" target="_blank" rel="noopener noreferrer">open live demo →</a>
-                                <a class="mono-link" href="https://github.com/amboffman/Venue-Insights-Platform" target="_blank" rel="noopener noreferrer">read the source →</a>
+                                <a class="mono-link" href="https://venue-insights-platform.vercel.app" target="_blank" rel="noopener noreferrer">open live demo<span class="sr-only"> of Venue Insights</span> →</a>
+                                <a class="mono-link" href="https://github.com/amboffman/Venue-Insights-Platform" target="_blank" rel="noopener noreferrer">read the source<span class="sr-only"> for Venue Insights</span> →</a>
                             </div>
                         </div>
                         <aside class="proj-card__stats" aria-label="Venue Insights eval metrics">
@@ -299,8 +299,8 @@
                             </ul>
                             <p class="proj-card__tags">TypeScript<span class="sep">·</span>Next.js 16<span class="sep">·</span>Vercel AI SDK<span class="sep">·</span>Claude Haiku 4.5<span class="sep">·</span>PostGIS / Drizzle<span class="sep">·</span>MapLibre</p>
                             <div class="proj-card__links">
-                                <a class="mono-link" href="https://asknearby.vercel.app" target="_blank" rel="noopener noreferrer">open live demo →</a>
-                                <a class="mono-link" href="https://github.com/amboffman/asknearby" target="_blank" rel="noopener noreferrer">read the source →</a>
+                                <a class="mono-link" href="https://asknearby.vercel.app" target="_blank" rel="noopener noreferrer">open live demo<span class="sr-only"> of AskNearby</span> →</a>
+                                <a class="mono-link" href="https://github.com/amboffman/asknearby" target="_blank" rel="noopener noreferrer">read the source<span class="sr-only"> for AskNearby</span> →</a>
                             </div>
                         </div>
                         <aside class="proj-card__stats" aria-label="AskNearby eval metrics">
@@ -561,8 +561,9 @@
             </div>
         </section>
 
-        <!-- Contact -->
-        <section id="contact" class="section cv-auto">
+        <!-- Contact (no cv-auto: as the last section, its 720px placeholder on mobile
+             lets the form overflow under the footer and fail Lighthouse's tap-target audit) -->
+        <section id="contact" class="section">
             <div class="section__inner">
                 <div class="section__head">
                     <h2 class="section__title"><span class="slashes">//</span>Open Channel</h2>

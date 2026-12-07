@@ -32,7 +32,7 @@
   --border-strong: rgba(148, 163, 184, 0.24);
   --text:          #e6edf3;
   --muted:         #8b949e;
-  --subtle:        #58636e;
+  --subtle:        #7a8691; /* dimmest text token: keep >= 4.5:1 on --surface-2 */
   --cyan:          #22d3ee;
   --cyan-dim:      rgba(34, 211, 238, 0.14);
   --green:         #4ade80;
@@ -94,6 +94,17 @@ a { color: inherit; }
 
 strong { font-weight: 600; color: var(--text); }
 em { font-style: italic; }
+
+/* Screen-reader-only text (e.g. to disambiguate repeated link labels) */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
 
 .skip-link {
   position: absolute;
@@ -249,6 +260,7 @@ body.high-contrast .site-header { background: rgba(0, 0, 0, 0.92); }
   color: var(--muted);
   text-decoration: none;
   transition: color 0.2s;
+  padding-block: 4px; margin-block: -4px; /* >=24px tap target, no layout shift */
 }
 .site-header__link:hover { color: var(--text); }
 .site-header__link .idx { color: var(--cyan); margin-right: 6px; font-weight: 600; }
@@ -601,6 +613,7 @@ html.js .reveal--d3 { transition-delay: 0.24s; }
   color: var(--text);
   text-decoration: none;
   transition: color 0.2s;
+  padding-block: 4px; margin-block: -4px; /* >=24px tap target, no layout shift */
 }
 .proj-card__repo .owner { color: var(--subtle); font-weight: 500; }
 .proj-card__repo:hover { color: var(--cyan); }
@@ -1290,15 +1303,20 @@ textarea.contact-form__input { resize: vertical; min-height: 120px; }
   color: var(--muted);
   text-decoration: none;
   transition: color 0.2s;
+  padding-block: 4px; margin-block: -4px; /* >=24px tap target, no layout shift */
 }
 .site-footer__links a:hover { color: var(--cyan); }
 .site-footer__cta {
   color: var(--green);
-  text-decoration: none;
+  /* always underlined: green vs --subtle text is < 3:1, so color alone can't mark it as a link */
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--green) 40%, transparent);
+  text-underline-offset: 3px;
   white-space: nowrap;
+  transition: text-decoration-color 0.2s;
 }
 .site-footer__cta:hover,
-.site-footer__cta:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+.site-footer__cta:focus-visible { text-decoration-color: currentColor; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1020px) {
